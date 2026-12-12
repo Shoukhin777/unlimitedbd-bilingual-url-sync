@@ -1,0 +1,18 @@
+# UnlimitedBD Bilingual URL Sync
+
+> Reconcile approved Bengali and English page paths using stable content IDs and produce a conflict-aware mapping and redirect change plan.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Published mapping and current language-page records with content IDs and relative URL paths.
+
+Outputs: New mappings, redirect proposals and explicit conflicts or incomplete pairs.
+
+Limits: Does not scrape, edit or deploy a website. Paths are caller-supplied. Redirect suggestions require operator approval; no automatic redirects or deletions.

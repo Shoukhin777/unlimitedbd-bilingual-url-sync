@@ -1,0 +1,26 @@
+{
+  "previous": [
+    {
+      "id": "demo",
+      "bn": "/bn/old",
+      "en": "/en/old"
+    }
+  ],
+  "pages": [
+    {
+      "id": "demo",
+      "language": "bn",
+      "path": "/bn/new"
+    },
+    {
+      "id": "demo",
+      "language": "en",
+      "path": "/en/new"
+    },
+    {
+      "id": "second",
+      "language": "en",
+      "path": "/en/second"
+    }
+  ]
+}
